@@ -1,0 +1,192 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Mama Osha Restaurant
+    </head>
+    <body>
+        <header>
+            <h1>mama Osha Restaurant</h1>
+            <p>Aunthetic Swahili Coastal Cuisine -Nairobi, Kenya</p>
+
+            <Nav>
+                <a href="#home">Home</a>
+                <a href="#menu">Menu</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#contact">Reserve a Table</a>
+            </Nav>
+        </header>
+            <main>
+                <section id="home">
+                    <h2>Welcome to Mama Osha</h2>
+                    <p>Where every meal tells a story of the kenyan coast.
+                   Fresh seafood, Rich pilau, and warm hospitality
+                   - right in the heart of Nairobi.</p>
+                   
+                   <img
+                     scr="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8cmVzdGF1cmFudHxlbnwwfHwwfHx8MA%3D%3D
+                     alt="A beautiful set restaurant table"
+                     widh="800"
+                   >
+            </section>
+
+            <section id="about">
+                <h2>Our Story</h2>
+                <p>Mama Osha was founded in 2010 by chef Osha Mwangola,
+                who grew up up cooking on the Mombasacoast.Her dream was
+                to bring the flavours of  home to Nairobi.</p>
+                <p>Today , Mama Osha serves over
+                <strong>200 guest daily</strong>strong>
+                and has won
+                <em>Best Swahili Restaurant in Nairobi</em>
+                award three years running.</p>
+            </section>
+            <section id="menu">
+                <h2>Our Menu</h2> 
+                
+                <table border="1"
+
+                 <thead>
+                    <tr>
+                      <th>Dish</th>
+                      <th>Description</th>
+                      <th>Price (ksh)</th>
+                    </tr>
+                 </thead>
+
+                 <tbody>
+                    <tr>
+                      <td>Pilau ya Pwani</td>  
+                      <td>Coastal spiced rice with tender beef</td>
+                      <td>550</td>
+                    </tr>
+                    <tr>
+                      <td>Grilled Tilapia</td>  
+                      <td>Whole tilapia with coconut sauce gamp; Kachumbari</td> 
+                      <td>750</td>
+                    </tr> 
+                    <tr
+                      <td>Biryani ya kuku</td>
+                      <td>Fragrant chicken biryani, chef's signature</td> 
+                      <td>650</td>
+                    </tr>
+                    <tr>
+                      <td>Mahamri gamp; chai</td>  
+                      <td>Traditional coconut doughnuts with spiced tea</td>  
+                      <td>200</td>
+                    </tr>
+                    <tr>
+                      <td>Octopus Stew</td>  
+                      <td>Slow-cooked octopus in tomato gamp; coconut milk</td>
+                      <td>900</td>
+                    </tr>
+                 </tbody>
+                 
+                </table>
+            </section>
+            
+            <section id="gallery"
+              <h2>Food Gallery</h2>
+
+              <figure>
+                <img
+                  scr="https://www.google.com/search?vsrid=CIeW3aC3_-n5ugEQAhgBIiQxNzMzMDAxMy1jNDU1LTQwZGEtYmIwNy1hMGY4YmI4ZTYyYTkyeyICbHUoGkJzCi5sZmUtZHVtbXk6MzlkODlkYWItZmE3Mi00MDAyLWE3NmYtZmZhNWJiYTAxZmUyEkEKPy9ibnMvbHUvYm9yZy9sdS9ibnMvbGVucy1mcm9udGVuZC1hcGkvcHJvZC5sZW5zLWZyb250ZW5kLWFwaS85Nzian4mf35yTAw&vsint=CAIqDAoCCAcSAggKGAEgATojChYNAAAAPxUAAAA_HQAAgD8lAACAPzABEJMCGLcBJQAAgD8&udm=26&lns_mode=un&source=lns.web.gisivli&vsdim=275,183&gsessionid=9-vgfHs5ikDBAykM0JhlCXH1XBLLTW56PPQvOkOIcDlNulUT7rx35A&lsessionid=YvClIzlzvF3v82cU21JWIt43RNAFgpyDfnP-hqU16SmpLTzM1kzmFA&lns_surface=19&authuser=0&lns_vfs=e&qsubts=1773400381917&biw=1366&bih=641&ved=0CBgQh6cGahcKEwjAgI2d35yTAxUAAAAAHQAAAAAQCA&tbnid=ogppC-TKo4mNQM&ictx=2"
+                  alt="A colourful plate of food"
+                  widh="300"
+                >
+                <figcaption>Our famous coastal Pilau</figcaption> 
+              </figure>
+
+              <figure>
+                <img
+                  scr="https://img.freepik.com/free-photo/grilled-salmon-fish-with-various-vegetables-pan-flaming-grill-pepper-lemon-salt-herb-decoration-selective-focus-healthy-meal-concept_1150-37791.jpg?semt=ais_rp_progressive&w=740&q=80"
+                  alt="Grilled fish with vegetables"
+                  widh="300"
+                >
+                <figcaption>Grilled Tilapia with coconut Sauces</figcaption>
+              </figure>
+
+              <figure>
+                <img
+                  scr="https://content.instructables.com/FIM/CHI6/K14V8WJH/FIMCHI6K14V8WJH.jpg"
+                  alt="Desert on a plate"
+                  widh="300"
+                >
+                <figcaption>Mahamri gamp; Spiced Chai</figcaption>
+              </figure>
+
+            </section>
+
+            <section id="contact">
+              <h2>Reserve a Table</h2>
+              <p>Fill in form below and we will confirm your booking.</p>
+
+              <form action="#" method="post">
+
+                <Label for="name">Full Name:</Label>
+                <input type="text" id="name" name="name"
+                       placeholder="Lamillton" required>
+                <br><br>
+
+                <Label for="email">Email Address:</Label>
+                <input type="email" id="email" name="email"
+                       placeholder="[email protected]" required>
+                <br><br>
+
+                <Label for="phone">Phone Number:<Phone Number:</Lable>
+                <input type="tel" id="phone" name="phone"
+                       place holder="074521732">
+                <br><br>
+
+                <Label for="date">Preferred Date:</Label>
+                <input type="date" id="date" name="date" required>
+                <br><br>
+
+                <Label for="guests">Number of Guests:</Label>
+                <input type="number" id="guests" name="guests"
+                       min="1" max="20" value="2" required>
+                <br><br>
+
+                <Label for="message">Special Request:</Label>
+                <br>
+                <textarea id="message" name="message"
+                          rows="4" cols="40"
+                          placeholder="e.g. Vegeterian, birthday celebration..."
+                <>/textarea>
+                <br><br>
+
+                <button type="submit">Book My Table</button>
+
+                </form>
+            </section>
+
+        </main>
+
+        <footer>
+          <h3> Mama Osha Restaurant</h3>
+
+          <address>
+               Along Kenyatta Avenue, Nairobi, Kenya<br>
+               <a href="tel:0745921732">+254 717396073</a><br>
+
+          </a>
+        </address>
+
+        <p>Opening Hours: Mon-Sat 11am-10pm gamp;Sun 12pm-9pm</p>
+
+        <p>copy; 2025 Mama Osha Restaurant. All rights reserved.</p>
+    </footer>
+
+
+
+
+
+
+                </thead></thead>   
+                </p>
+            
+            
+            
+
+</html>
